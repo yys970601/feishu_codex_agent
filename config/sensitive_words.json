@@ -1,0 +1,20 @@
+{
+  "replacements": [
+    {
+      "word": "抽水",
+      "replacement": "chou shui"
+    },
+    {
+      "word": "上分",
+      "replacement": "shang fen"
+    },
+    {
+      "word": "下分",
+      "replacement": "xia fen"
+    },
+    {
+      "word": "下注",
+      "replacement": "xia zhu"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "feishuAdapter": {
+    "allowedChatIds": [],
+    "allowedSenderIds": [],
+    "allowedBotSenderIds": [],
+    "botMentionIds": ["cli_a9521d6b68391cd1"],
+    "selfSenderIds": ["cli_a9521d6b68391cd1"],
+    "acceptWithoutMentionMessageTypes": ["interactive", "merge_forward"],
+    "replyMode": "reply_in_thread"
+  },
+  "codexHost": {
+    "cwd": ".",
+    "model": "gpt-5.5",
+    "reasoningEffort": "high"
+  },
+  "policy": {
+    "shellToolEnabled": true,
+    "sandbox": "danger-full-access",
+    "approvalPolicy": "never",
+    "allowedMcpServers": ["*"],
+    "autoApproveMcpServers": ["*"]
+  },
+  "replySafety": {
+    "sensitiveWordsFile": "./sensitive_words.json"
+  }
+}

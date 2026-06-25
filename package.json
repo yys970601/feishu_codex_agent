@@ -1,0 +1,37 @@
+{
+  "name": "feishu-codex-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node ./src/main.mjs --config ./config/feishu_agent.json",
+    "start:win": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/windows/start_feishu_agent.ps1",
+    "start:mac": "bash ./scripts/mac/start_feishu_agent.sh",
+    "status:win": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/windows/status_feishu_agent.ps1",
+    "stop:win": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/windows/stop_feishu_agent.ps1",
+    "status:mac": "bash ./scripts/mac/status_feishu_agent.sh",
+    "stop:mac": "bash ./scripts/mac/stop_feishu_agent.sh",
+    "test": "node --test ./test/basic.test.mjs",
+    "check:syntax": "node ./scripts/check-syntax.mjs",
+    "check:shell": "node ./scripts/check-shell-scripts.mjs",
+    "check:audit": "npm audit --audit-level=high --registry=https://registry.npmjs.org/",
+    "check": "npm run check:syntax && npm run check:shell && npm test",
+    "release-check": "npm ci && npm run check && npm run check:audit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "sharp": "^0.34.5",
+    "ws": "8.21.0",
+    "zod": "3.25.76"
+  },
+  "overrides": {
+    "express-rate-limit": "8.5.1",
+    "fast-uri": "3.1.2",
+    "hono": "4.12.27",
+    "ip-address": "10.2.0",
+    "qs": "6.15.3"
+  }
+}
